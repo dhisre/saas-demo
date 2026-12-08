@@ -25,6 +25,8 @@ Next.js 16 (App Router, `proxy.ts`), TypeScript strict, PostgreSQL + Prisma 7, B
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run lint` | ESLint |
 | `npm test` | Vitest unit tests |
+| `npm run test:e2e` | Playwright smoke test. Starts the dev server, uses Google Chrome, creates and deletes a test user (`@e2e.test`) in your database |
+| `npm run rebrand` | Change brand name, domain, email and accent color (see `docs/CUSTOMIZE.md`) |
 | `npm run db:migrate` / `db:deploy` | Prisma migrations (dev / production) |
 | `npm run seed` | Create the demo user |
 

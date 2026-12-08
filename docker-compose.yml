@@ -1,0 +1,16 @@
+# Optional local Postgres. Use it with:  docker compose up -d
+# Then set DATABASE_URL="postgresql://postgres:postgres@localhost:5432/saas"
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: saas
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

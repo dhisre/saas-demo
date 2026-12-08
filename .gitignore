@@ -34,6 +34,9 @@ yarn-error.log*
 .env*
 !.env.example
 
+# gig screenshots and video
+/gig-assets/
+
 # playwright
 /test-results/
 /playwright-report/

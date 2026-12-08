@@ -8,6 +8,8 @@ export default defineConfig({
   fullyParallel: false,
   workers: 1,
   retries: process.env.CI ? 1 : 0,
+  // The dev server compiles routes on first use, which can take several seconds.
+  expect: { timeout: 20_000 },
   reporter: [["list"]],
   globalTeardown: "./e2e/global-teardown.ts",
   use: {

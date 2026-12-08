@@ -15,7 +15,8 @@
     "postinstall": "prisma generate",
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",
-    "seed": "tsx prisma/seed.ts"
+    "seed": "tsx prisma/seed.ts",
+    "rebrand": "node scripts/rebrand.mjs"
   },
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.1",
